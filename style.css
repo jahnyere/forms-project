@@ -13,7 +13,7 @@
 }
 
 .form-column{
-  width:44%
+  width:48%
 }
 
 input{
@@ -21,4 +21,19 @@ input{
   margin: 8px 0 24px 0;
   border: 1px solid #ccc;
   border-radius: 4px;
+}
+
+button{
+  width: 100%;
+  background-color: green;
+  color: white;
+  padding:12px 20px;
+  margin:8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor:pointer;
+}
+
+button:hover{
+  background-color: rgb(red, green, rgb(1, 92, 1));
 }
